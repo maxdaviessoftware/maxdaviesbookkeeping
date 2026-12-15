@@ -11,7 +11,7 @@ export const CURRENCY_STORAGE_KEY = "maxdavies-currency";
  */
 export const STARTING_PRICE: Record<Currency, string> = {
   GBP: "Monthly prices from £45",
-  USD: "Monthly prices from $49/month",
+  USD: "Monthly prices from $49",
 };
 
 /**
