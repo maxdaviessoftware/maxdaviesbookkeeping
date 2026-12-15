@@ -1,11 +1,15 @@
 
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Shield, Users, Zap } from "lucide-react";
+import { STARTING_PRICE, USD_PRICE_COMPARISON } from "@/lib/currency";
+import { useCurrency } from "@/hooks/use-currency";
 
 const Hero = () => {
+  const { currency } = useCurrency();
+
   return (
     <section className="text-primary-foreground py-20 lg:py-32 relative overflow-hidden" style={{
-      backgroundImage: `url('/lovable-uploads/b2511658-1bc3-402d-927f-d8bdad58b525.png')`,
+      backgroundImage: `url('/media/b2511658-1bc3-402d-927f-d8bdad58b525.png')`,
       backgroundSize: 'cover',
       backgroundPosition: 'center',
       backgroundRepeat: 'no-repeat'
@@ -41,10 +45,15 @@ const Hero = () => {
             We help businesses streamline their finances with precision and care.
           </p>
           
-          <div className="mb-6 sm:mb-8">
-            <div className="inline-block bg-accent/20 backdrop-blur-sm border border-accent/30 rounded-full px-4 sm:px-8 py-2 sm:py-3">
-              <span className="text-lg sm:text-2xl font-bold text-accent-foreground">Monthly prices from £45</span>
+          <div className="mb-6 sm:mb-8 px-4 sm:px-0">
+            <div className="inline-block max-w-full bg-accent/20 backdrop-blur-sm border border-accent/30 rounded-full px-4 sm:px-8 py-2 sm:py-3">
+              <span className="text-lg sm:text-2xl font-bold text-accent-foreground">{STARTING_PRICE[currency]}</span>
             </div>
+            {currency === "USD" && (
+              <p className="mt-4 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-primary-foreground/80">
+                {USD_PRICE_COMPARISON}
+              </p>
+            )}
           </div>
           
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center mb-8 sm:mb-12 px-4 sm:px-0">

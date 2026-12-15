@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import CurrencySwitch from "@/components/CurrencySwitch";
 import { Phone, Mail } from "lucide-react";
 
 const Header = () => {
@@ -8,7 +9,7 @@ const Header = () => {
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-3 flex-1 min-w-0">
             <img 
-              src="/lovable-uploads/dac11671-764f-4512-a8d8-ae369ae3cbfb.png" 
+              src="/media/dac11671-764f-4512-a8d8-ae369ae3cbfb.png" 
               alt="Max Davies" 
               className="w-10 h-10 md:w-12 md:h-12 rounded-lg object-cover flex-shrink-0"
             />
@@ -58,6 +59,9 @@ const Header = () => {
             </div>
             <Button variant="hero">Book Meeting</Button>
           </div>
+        </div>
+        <div className="mt-3 flex justify-end">
+          <CurrencySwitch />
         </div>
       </div>
     </header>

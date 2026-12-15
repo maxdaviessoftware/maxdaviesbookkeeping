@@ -46,7 +46,7 @@ const About = () => {
           <div className="relative">
             <div className="rounded-2xl overflow-hidden shadow-medium">
               <img 
-                src="/lovable-uploads/81317a20-dbb8-49f9-ac24-ed80fe050097.png" 
+                src="/media/81317a20-dbb8-49f9-ac24-ed80fe050097.png" 
                 alt="Our team collaborating on bookkeeping solutions" 
                 className="w-full h-auto"
               />
