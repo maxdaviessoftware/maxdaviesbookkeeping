@@ -6,13 +6,17 @@ export const CURRENCY_STORAGE_KEY = "maxdavies-currency";
  * GBP copy is the live site's existing wording and must stay exact.
  * USD amounts are fixed regional prices, not an exchange-rate conversion.
  *
- * The site only states one price (the hero starting price). It does not
- * publish other tiers or competitor figures, so those are not invented here.
+ * The site only states one service price (the hero starting price).
+ * The US comparison is approved copy for USD mode only. Software is a
+ * ceiling of $85, above the $49 service price, not a range that starts lower.
  */
 export const STARTING_PRICE: Record<Currency, string> = {
   GBP: "Monthly prices from £45",
   USD: "Monthly prices from $49",
 };
+
+export const USD_PRICE_COMPARISON =
+  "Most US bookkeepers charge $200–$500 a month, and software alone can cost up to $85.";
 
 /**
  * Canonical IANA zones for the United States, including Hawaii, Alaska,
