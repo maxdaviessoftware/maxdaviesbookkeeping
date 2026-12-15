@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import CurrencySwitch from "@/components/CurrencySwitch";
 import { Phone, Mail } from "lucide-react";
 
 const Header = () => {
@@ -58,6 +59,9 @@ const Header = () => {
             </div>
             <Button variant="hero">Book Meeting</Button>
           </div>
+        </div>
+        <div className="mt-3 flex justify-end">
+          <CurrencySwitch />
         </div>
       </div>
     </header>
