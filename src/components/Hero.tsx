@@ -9,7 +9,7 @@ const Hero = () => {
 
   return (
     <section className="text-primary-foreground py-20 lg:py-32 relative overflow-hidden" style={{
-      backgroundImage: `url('/lovable-uploads/b2511658-1bc3-402d-927f-d8bdad58b525.png')`,
+      backgroundImage: `url('/media/b2511658-1bc3-402d-927f-d8bdad58b525.png')`,
       backgroundSize: 'cover',
       backgroundPosition: 'center',
       backgroundRepeat: 'no-repeat'

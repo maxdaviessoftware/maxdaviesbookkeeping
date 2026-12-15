@@ -59,7 +59,7 @@ const SoftwareShowcase = () => {
               }}
             >
               <img 
-                src="/lovable-uploads/95e6e58e-ae0e-47f3-858d-50ee14054d7e.png" 
+                src="/media/95e6e58e-ae0e-47f3-858d-50ee14054d7e.png" 
                 alt="Max Davies Bookkeeping software dashboard" 
                 className="w-full h-auto"
               />
