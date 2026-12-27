@@ -1,6 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { CheckCircle, Calculator, TrendingUp, Shield, Clock, RefreshCw } from "lucide-react";
+import { openCalendlyBooking } from "@/lib/booking";
 
 const Services = () => {
   const services = [
@@ -98,7 +99,7 @@ const Services = () => {
               variant="accent" 
               size="lg" 
               className="text-lg px-8 py-4"
-              onClick={() => window.open('https://calendly.com/maxdavies236/bookkeeping-software-meeting-with-max-davies-clone', '_blank')}
+              onClick={openCalendlyBooking}
             >
               Get Started Today
             </Button>

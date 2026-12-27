@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import CurrencySwitch from "@/components/CurrencySwitch";
 import { Phone, Mail } from "lucide-react";
+import { openCalendlyBooking } from "@/lib/booking";
 
 const Header = () => {
   return (
@@ -57,7 +58,7 @@ const Header = () => {
                 <a href="mailto:maxdaviesbookkeeping@gmail.com?subject=Max Davies Bookkeeping" className="hover:text-primary transition-colors">maxdaviesbookkeeping@gmail.com</a>
               </div>
             </div>
-            <Button variant="hero">Book Meeting</Button>
+            <Button variant="hero" onClick={openCalendlyBooking}>Book Meeting</Button>
           </div>
         </div>
         <div className="mt-3 flex justify-end">
