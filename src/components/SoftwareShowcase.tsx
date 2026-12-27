@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Play, BarChart3, PieChart, TrendingUp, Calendar } from "lucide-react";
 import softwareDashboard from "@/assets/software-dashboard.jpg";
+import { openCalendlyBooking } from "@/lib/booking";
 
 const SoftwareShowcase = () => {
   return (
@@ -46,7 +47,7 @@ const SoftwareShowcase = () => {
               </div>
             </div>
             
-            <Button variant="hero" size="lg">
+            <Button variant="hero" size="lg" onClick={openCalendlyBooking}>
               Schedule Software Demo
             </Button>
           </div>

@@ -1,9 +1,10 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Calendar, Clock, Video } from "lucide-react";
+import { openCalendlyBooking } from "@/lib/booking";
 const CalendarBooking = () => {
   const handleBookConsultation = () => {
-    window.open('https://calendly.com/maxdavies236/bookkeeping-software-meeting-with-max-davies-clone', '_blank');
+    openCalendlyBooking();
   };
 
   return (

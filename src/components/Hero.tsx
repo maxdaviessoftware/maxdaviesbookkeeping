@@ -2,6 +2,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Shield, Users, Zap } from "lucide-react";
 import { STARTING_PRICE, USD_PRICE_COMPARISON } from "@/lib/currency";
+import { openCalendlyBooking } from "@/lib/booking";
 import { useCurrency } from "@/hooks/use-currency";
 
 const Hero = () => {
@@ -61,7 +62,7 @@ const Hero = () => {
               size="lg" 
               variant="accent" 
               className="text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 w-full sm:w-auto"
-              onClick={() => window.open('https://calendly.com/maxdavies236/bookkeeping-software-meeting-with-max-davies-clone', '_blank')}
+              onClick={openCalendlyBooking}
             >
               Schedule Free Consultation
               <ArrowRight className="ml-2 w-4 h-4 sm:w-5 sm:h-5" />
